@@ -1,5 +1,7 @@
 # Save & Load System: playable demo
 
+**[Get it on Fab](https://www.fab.com/listings/5451cfe0-10b0-43b2-8b0d-57253624b748)** · [Illustrated guide](https://heyheythere.com/docs/save-load/)
+
 Play the demo of **Save & Load System**, an Unreal Engine plugin by heyheythere, before you buy it.
 
 ## Download
